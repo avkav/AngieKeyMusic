@@ -458,6 +458,31 @@ header.site-header{
   font-size: .88rem;
 }
 
+.cert-card{
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.cert-card img{
+  width: 200px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.cert-text h4{ margin: 0 0 8px; color: var(--text); font-size: 1.1rem; }
+.cert-text p{ color: var(--text-dim); margin: 0 0 16px; }
+
+@media (max-width: 620px){
+  .cert-card{ flex-direction: column; text-align: center; }
+}
+
 /* ==========================================================================
    Contacto
    ========================================================================== */
